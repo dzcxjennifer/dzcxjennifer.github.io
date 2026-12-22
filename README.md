@@ -12,7 +12,7 @@ I received my bachelor's degree in Industrial Engineering and Operations Researc
 </h1>
 
 ### Selected Work In Progress
-1. Matching under Deteriorating Quality \
+1. [Matching under Deteriorating Quality](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7808898) \
 Itai Ashlagi\*, Xin Jennifer Chen\*, Angela Kohlenberg\*\
 &ensp; - INFORMS Healthcare 2026
 
